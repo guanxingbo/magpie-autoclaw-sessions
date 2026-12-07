@@ -54,7 +54,7 @@ Usually untouched.
 | Option | Default | What it does |
 | --- | --- | --- |
 | `port` | `3493` | The local service's port; listens on 127.0.0.1 only |
-| `exportDir` | empty | Absolute path of the export folder; left empty, `Documents\AutoClaw 会话导出` |
+| `exportDir` | empty | Absolute path of the export folder; left empty, `Documents\AutoClaw Exports` |
 
 See the current options:
 

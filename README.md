@@ -25,7 +25,7 @@ The plugin is on by default once added, and an "AutoClaw Sessions" item appears 
 | Option | Default | What it does |
 | --- | --- | --- |
 | `port` | `3493` | The port the local service listens on; 127.0.0.1 only |
-| `exportDir` | empty | Absolute path of the export folder; left empty, `Documents\AutoClaw 会话导出` |
+| `exportDir` | empty | Absolute path of the export folder; left empty, `Documents\AutoClaw Exports` |
 
 View and set them with `magpie plugin options <plugin path>`. The JSON's quoting differs by terminal; use forward slashes in path values — the spellings that work are in [INSTALL.md](INSTALL.md). `magpie plugin options <plugin path> off` puts the defaults back.
 

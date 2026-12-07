@@ -25,7 +25,7 @@ magpie plugin add <这个文件夹的路径>
 | 选项 | 默认 | 说明 |
 | --- | --- | --- |
 | `port` | `3493` | 本地服务监听的端口，只听 127.0.0.1 |
-| `exportDir` | 空 | 导出文件夹的绝对路径；留空是“文档/AutoClaw 会话导出” |
+| `exportDir` | 空 | 导出文件夹的绝对路径；留空是 `Documents\AutoClaw Exports` |
 
 查看与设置：`magpie plugin options <插件路径>`。设置时 JSON 的写法随终端不同，路径值用正斜杠，可用的写法见[安装说明.md](安装说明.md)；`magpie plugin options <插件路径> off` 恢复默认。
 
