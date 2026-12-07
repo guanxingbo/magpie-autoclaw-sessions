@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="autoclaw-sessions-token" content="__SERVICE_TOKEN__">
+<title>AutoClaw 会话</title>
+<link rel="stylesheet" href="style.css">
+<script src="words.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="brand" id="brand">AutoClaw 会话</div>
+    <div class="search">
+      <input id="q" type="search" spellcheck="false" autocomplete="off" placeholder="搜索会话内容">
+    </div>
+    <div class="state" id="state"><i></i><span>…</span></div>
+  </header>
+  <div class="columns">
+    <nav class="side" id="side" aria-label="Sessions"></nav>
+    <main class="main" id="main"></main>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+</div>
+</body>
+</html>

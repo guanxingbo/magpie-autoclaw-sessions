@@ -1,0 +1,38 @@
+{
+  "name": "magpie-autoclaw-sessions",
+  "version": "0.1.0",
+  "description": "Browse, search and export the sessions AutoClaw keeps on this computer, in a page in magpie's window. Read-only.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "lib", "page", "ui", "README.md", "INSTALL.md"],
+  "license": "MIT",
+  "author": { "name": "guanxingbo", "email": "guanxingbo@126.com" },
+  "engines": {
+    "magpie": ">=0.1.3681"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "keywords": ["magpie", "magpie-plugin", "magpie-page", "autoclaw", "sessions"],
+  "magpie": {
+    "page": {
+      "title": "AutoClaw Sessions",
+      "titles": {
+        "zh": "AutoClaw 会话",
+        "zh-TW": "AutoClaw 會話"
+      },
+      "file": "page/index.html",
+      "icon": "page/icon.svg",
+      "keepAlive": true,
+      "service": {
+        "port": 3493,
+        "option": "port"
+      }
+    },
+    "permissions": [],
+    "options": {
+      "port": 3493,
+      "exportDir": ""
+    }
+  }
+}

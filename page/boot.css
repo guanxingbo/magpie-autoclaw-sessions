@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+html, body { margin: 0; height: 100%; }
+body {
+  display: grid; place-items: center;
+  font: 13px/1.5 var(--magpie-font, system-ui, -apple-system, "Segoe UI", sans-serif);
+  background: var(--magpie-bg, Canvas); color: var(--magpie-fg, CanvasText);
+}
+.boot { max-width: 420px; padding: 0 16px; text-align: center; color: var(--magpie-muted, GrayText); }
+.boot h1 { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--magpie-fg, CanvasText); }
+.boot p { margin: 0; }
+.boot button { margin-top: 10px; font: inherit; color: inherit; padding: 4px 14px; }
